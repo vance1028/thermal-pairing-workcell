@@ -71,5 +71,10 @@
     "P039",
     "P051",
     "P062"
-  ]
+  ],
+  "observations": {
+    "internalReportPeriodMs": 1000,
+    "minReferenceBatchSize": 2,
+    "mountReferenceAt": 15100
+  }
 }

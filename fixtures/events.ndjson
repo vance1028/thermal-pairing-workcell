@@ -9,3 +9,13 @@
 {"kind": "pulse", "body": {"bay": "V1", "module": "P022", "token": "A5", "ms": 1300, "amp": 4, "volts": 11.3, "capacity": 90, "at": 15910}}
 {"kind": "pulse", "body": {"bay": "V1", "module": "P023", "token": "A6", "ms": 1300, "amp": 4, "volts": 11.37, "capacity": 91, "at": 16600}}
 {"kind": "custody", "body": {"kit": "R1-K1", "module": "P034", "place": "pack", "seal": "undone", "at": 16400}}
+{"kind": "tray", "body": {"module": "P039", "position": "warm", "boot": 8, "observedAt": 4220, "present": true}}
+{"kind": "tray", "body": {"module": "P051", "position": "warm", "boot": 8, "observedAt": 4360, "present": true}}
+{"kind": "ambient", "body": {"box": "D2", "zone": "warm", "lowC": 24.6, "highC": 25.1, "at": 4710}}
+{"kind": "internal", "body": {"module": "P039", "lowC": 24.7, "highC": 25.1, "fixture": "F7", "boot": 3, "at": 5100}}
+{"kind": "internal", "body": {"module": "P051", "lowC": 24.5, "highC": 25.0, "fixture": "F9", "boot": 3, "at": 5110}}
+{"kind": "internal", "body": {"module": "P039", "lowC": 24.7, "highC": 25.1, "fixture": "F7", "boot": 3, "at": 10100}}
+{"kind": "internal", "body": {"module": "P051", "lowC": 24.5, "highC": 24.8, "fixture": "F9", "boot": 3, "at": 10110}}
+{"kind": "pulse", "body": {"bay": "V1", "module": "P039", "token": "A17", "ms": 1700, "amp": 4, "volts": 11.35, "capacity": 89.5, "at": 10400}}
+{"kind": "pulse", "body": {"bay": "V2", "module": "P051", "token": "A18", "ms": 1700, "amp": 4, "volts": 11.39, "capacity": 90.2, "at": 10520}}
+{"kind": "internal", "body": {"module": "P022", "lowC": 18.2, "highC": 18.8, "fixture": "F6", "boot": 9, "at": 15800}}

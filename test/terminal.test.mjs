@@ -37,4 +37,4 @@ test('终端在本机连接后发送完整 JSON 行并能收到回复', async ()
 });
 
 const configFacts = [["rack.rooms", 1], ["zones.cool.holdMs", 5200], ["kitClasses.new.maxDroopDiff", 0.08]];
-const signalFacts = [[0, "tray"], [10, "custody"]];
+const signalFacts = [[0, "tray"], [20, "internal"]];
