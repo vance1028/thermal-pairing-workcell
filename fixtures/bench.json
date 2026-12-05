@@ -1,0 +1,411 @@
+{
+  "devices": [
+    {
+      "id": "cabinet",
+      "wire": "line",
+      "boot": 8,
+      "history": 14,
+      "commandHistory": 2,
+      "commands": [
+        "admit",
+        "release"
+      ]
+    },
+    {
+      "id": "thermal",
+      "wire": "length",
+      "boot": 9,
+      "history": 8,
+      "commandHistory": 2,
+      "commands": [
+        "verify"
+      ]
+    },
+    {
+      "id": "tester",
+      "wire": "length",
+      "boot": 6,
+      "history": 16,
+      "commandHistory": 3,
+      "commands": [
+        "sample",
+        "abort"
+      ]
+    },
+    {
+      "id": "packpoint",
+      "wire": "line",
+      "boot": 12,
+      "history": 8,
+      "commandHistory": 1,
+      "commands": [
+        "stage",
+        "seal"
+      ]
+    },
+    {
+      "id": "rack",
+      "wire": "line",
+      "boot": 5,
+      "history": 8,
+      "commandHistory": 1,
+      "commands": [
+        "assign"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "device": "cabinet",
+      "at": 100,
+      "kind": "tray",
+      "body": {
+        "module": "P022",
+        "position": "cool",
+        "boot": 8,
+        "observedAt": 5000,
+        "present": true
+      }
+    },
+    {
+      "device": "cabinet",
+      "at": 190,
+      "kind": "ambient",
+      "body": {
+        "box": "D1",
+        "zone": "cool",
+        "lowC": 16.4,
+        "highC": 17.2,
+        "at": 5070
+      }
+    },
+    {
+      "device": "thermal",
+      "at": 280,
+      "kind": "internal",
+      "body": {
+        "module": "P022",
+        "lowC": 18.4,
+        "highC": 19.2,
+        "fixture": "F1",
+        "boot": 9,
+        "at": 7410
+      }
+    },
+    {
+      "device": "thermal",
+      "at": 370,
+      "kind": "internal",
+      "body": {
+        "module": "P022",
+        "lowC": 17.7,
+        "highC": 18.1,
+        "fixture": "F1",
+        "boot": 9,
+        "at": 9800
+      }
+    },
+    {
+      "device": "thermal",
+      "at": 460,
+      "kind": "internal",
+      "body": {
+        "module": "P023",
+        "lowC": 17.4,
+        "highC": 17.8,
+        "fixture": "F5",
+        "boot": 3,
+        "at": 8700
+      }
+    },
+    {
+      "device": "cabinet",
+      "at": 550,
+      "kind": "tray",
+      "body": {
+        "module": "P022",
+        "position": "shelf-1",
+        "boot": 8,
+        "observedAt": 14950,
+        "present": true
+      }
+    },
+    {
+      "device": "thermal",
+      "at": 640,
+      "kind": "internal",
+      "body": {
+        "module": "P022",
+        "lowC": 17.8,
+        "highC": 18.2,
+        "fixture": "F1",
+        "boot": 9,
+        "at": 15000
+      }
+    },
+    {
+      "device": "tester",
+      "at": 730,
+      "kind": "fixture",
+      "body": {
+        "bay": "V1",
+        "fixture": "F6",
+        "module": "P022",
+        "match": true,
+        "at": 15400
+      }
+    },
+    {
+      "device": "tester",
+      "at": 820,
+      "kind": "pulse",
+      "body": {
+        "bay": "V1",
+        "module": "P022",
+        "token": "A5",
+        "ms": 1300,
+        "amp": 4,
+        "volts": 11.3,
+        "capacity": 90,
+        "at": 15910
+      }
+    },
+    {
+      "device": "tester",
+      "at": 910,
+      "kind": "pulse",
+      "body": {
+        "bay": "V1",
+        "module": "P023",
+        "token": "A6",
+        "ms": 1300,
+        "amp": 4,
+        "volts": 11.37,
+        "capacity": 91,
+        "at": 16600
+      }
+    },
+    {
+      "device": "packpoint",
+      "at": 1000,
+      "kind": "custody",
+      "body": {
+        "kit": "R1-K1",
+        "module": "P034",
+        "place": "pack",
+        "seal": "undone",
+        "at": 16400
+      }
+    },
+    {
+      "device": "cabinet",
+      "at": 1090,
+      "kind": "tray",
+      "body": {
+        "module": "P039",
+        "position": "warm",
+        "boot": 8,
+        "observedAt": 4220,
+        "present": true
+      }
+    },
+    {
+      "device": "cabinet",
+      "at": 1180,
+      "kind": "tray",
+      "body": {
+        "module": "P051",
+        "position": "warm",
+        "boot": 8,
+        "observedAt": 4360,
+        "present": true
+      }
+    },
+    {
+      "device": "cabinet",
+      "at": 1270,
+      "kind": "ambient",
+      "body": {
+        "box": "D2",
+        "zone": "warm",
+        "lowC": 24.6,
+        "highC": 25.1,
+        "at": 4710
+      }
+    },
+    {
+      "device": "thermal",
+      "at": 1360,
+      "kind": "internal",
+      "body": {
+        "module": "P039",
+        "lowC": 24.7,
+        "highC": 25.1,
+        "fixture": "F7",
+        "boot": 3,
+        "at": 5100
+      }
+    },
+    {
+      "device": "thermal",
+      "at": 1450,
+      "kind": "internal",
+      "body": {
+        "module": "P051",
+        "lowC": 24.5,
+        "highC": 25.0,
+        "fixture": "F9",
+        "boot": 3,
+        "at": 5110
+      }
+    },
+    {
+      "device": "thermal",
+      "at": 1540,
+      "kind": "internal",
+      "body": {
+        "module": "P039",
+        "lowC": 24.7,
+        "highC": 25.1,
+        "fixture": "F7",
+        "boot": 3,
+        "at": 10100
+      }
+    },
+    {
+      "device": "thermal",
+      "at": 1630,
+      "kind": "internal",
+      "body": {
+        "module": "P051",
+        "lowC": 24.5,
+        "highC": 24.8,
+        "fixture": "F9",
+        "boot": 3,
+        "at": 10110
+      }
+    },
+    {
+      "device": "rack",
+      "at": 1700,
+      "kind": "rack",
+      "body": {
+        "position": "shelf-1",
+        "module": "P039",
+        "present": true,
+        "physicalAt": 10900
+      }
+    },
+    {
+      "device": "tester",
+      "at": 1720,
+      "kind": "pulse",
+      "body": {
+        "bay": "V1",
+        "module": "P039",
+        "token": "A17",
+        "ms": 1700,
+        "amp": 4,
+        "volts": 11.35,
+        "capacity": 89.5,
+        "at": 10400
+      }
+    },
+    {
+      "device": "thermal",
+      "at": 1750,
+      "kind": "internal",
+      "body": {
+        "module": "P034",
+        "lowC": 17.1,
+        "highC": 17.7,
+        "fixture": "F8",
+        "boot": 12,
+        "at": 11900
+      }
+    },
+    {
+      "device": "tester",
+      "at": 1810,
+      "kind": "pulse",
+      "body": {
+        "bay": "V2",
+        "module": "P051",
+        "token": "A18",
+        "ms": 1700,
+        "amp": 4,
+        "volts": 11.39,
+        "capacity": 90.2,
+        "at": 10520
+      }
+    },
+    {
+      "device": "thermal",
+      "at": 1830,
+      "kind": "internal",
+      "body": {
+        "module": "P034",
+        "lowC": 17.1,
+        "highC": 17.6,
+        "fixture": "F8",
+        "boot": 12,
+        "at": 17240
+      }
+    },
+    {
+      "device": "thermal",
+      "at": 1900,
+      "kind": "internal",
+      "body": {
+        "module": "P022",
+        "lowC": 18.2,
+        "highC": 18.8,
+        "fixture": "F6",
+        "boot": 9,
+        "at": 15800
+      }
+    },
+    {
+      "device": "tester",
+      "at": 1900,
+      "kind": "pulse",
+      "body": {
+        "module": "P034",
+        "bay": "V1",
+        "token": "study-18",
+        "ms": 1500,
+        "amp": 4,
+        "volts": 11.32,
+        "capacity": 90.2,
+        "at": 17310
+      }
+    },
+    {
+      "device": "tester",
+      "at": 1990,
+      "kind": "pulse",
+      "body": {
+        "module": "P039",
+        "bay": "V1",
+        "token": "study-20",
+        "ms": 1550,
+        "amp": 4,
+        "volts": 11.39,
+        "capacity": 90,
+        "at": 18310
+      }
+    },
+    {
+      "device": "packpoint",
+      "at": 2010,
+      "kind": "custody",
+      "body": {
+        "kit": "R2-K1",
+        "module": "P051",
+        "place": "pack",
+        "seal": "undone",
+        "at": 18400
+      }
+    }
+  ]
+}
