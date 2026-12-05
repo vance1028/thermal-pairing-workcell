@@ -1,0 +1,10 @@
+{"kind": "test", "body": {"bay": "S1", "fixture": "F1", "serial": "P022", "profile": "wide", "token": "attempt5"}}
+{"kind": "phase", "body": {"bay": "S1", "token": "attempt5", "phase": "running", "reason": "received"}}
+{"kind": "pulse", "body": {"bay": "S1", "token": "attempt5", "monotonicMs": 1300, "amp": 26, "volts": 11.3, "tempC": 25}}
+{"kind": "pulse", "body": {"bay": "S2", "token": "attempt8", "monotonicMs": 1300, "amp": -12, "volts": 11.5, "tempC": 24}}
+{"kind": "phase", "body": {"bay": "S2", "token": "attempt8", "phase": "idle", "reason": "tray-open"}}
+{"kind": "test", "body": {"bay": "S3", "fixture": "F3", "serial": "P023", "profile": "shallow", "token": "attempt9"}}
+{"kind": "phase", "body": {"bay": "S3", "token": "attempt9", "phase": "running", "reason": "received"}}
+{"kind": "pulse", "body": {"bay": "S3", "token": "attempt9", "monotonicMs": 1300, "amp": 18, "volts": 11.9, "tempC": 24}}
+{"kind": "pulse", "body": {"bay": "S3", "token": "attempt9", "monotonicMs": 2400, "amp": 0, "volts": 12.1, "tempC": 25}}
+{"kind": "phase", "body": {"bay": "S1", "token": "attempt5", "phase": "stopped", "reason": "bus-limit"}}

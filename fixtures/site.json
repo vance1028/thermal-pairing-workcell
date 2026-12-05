@@ -1,0 +1,65 @@
+{
+  "bus": {
+    "drawA": 42,
+    "feedA": 18
+  },
+  "profiles": [
+    {
+      "id": "shallow",
+      "amps": [
+        18,
+        0
+      ],
+      "neverPause": []
+    },
+    {
+      "id": "wide",
+      "amps": [
+        26,
+        -12,
+        22
+      ],
+      "neverPause": [
+        [
+          1200,
+          6800
+        ]
+      ]
+    }
+  ],
+  "kitClasses": {
+    "legacy": {
+      "maxCapacityDiff": 3
+    },
+    "new": {
+      "maxCapacityDiff": 2,
+      "maxDroopDiff": 0.08
+    }
+  },
+  "orders": [
+    {
+      "id": "R1",
+      "type": "legacy",
+      "quantity": 1
+    },
+    {
+      "id": "R2",
+      "type": "new",
+      "quantity": 2
+    }
+  ],
+  "bays": [
+    {
+      "id": "S1",
+      "regen": true
+    },
+    {
+      "id": "S2",
+      "regen": true
+    },
+    {
+      "id": "S3",
+      "regen": false
+    }
+  ]
+}
