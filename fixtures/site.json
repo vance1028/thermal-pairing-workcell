@@ -82,7 +82,9 @@
     "singleColdSeat": true,
     "f6RemountMs": 1100,
     "f8RemountMs": 250,
-    "handoverMs": 360
+    "handoverMs": 360,
+    "swapDocumentationMs": 1050,
+    "oldOrderMoveFromRackMs": 2400
   },
   "pairingObservations": [
     {
@@ -129,10 +131,25 @@
       "recoveryMs": 309,
       "clamp": "F8",
       "curve": "study-18"
+    },
+    {
+      "module": "P034",
+      "zone": "cool",
+      "capacity": 90.2,
+      "droopV": 0.4,
+      "recoveryMs": 309,
+      "clamp": "F8",
+      "curve": "study-18"
     }
   ],
   "heldFor": {
     "P022": "R2",
     "P039": "R1"
+  },
+  "priorNotice": {
+    "order": "R2",
+    "heldModule": "P022",
+    "editableUntilSeal": true,
+    "partnerReceived": true
   }
 }
