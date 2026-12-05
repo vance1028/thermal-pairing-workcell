@@ -406,6 +406,34 @@
         "seal": "undone",
         "at": 18400
       }
+    },
+    {
+      "device": "thermal",
+      "at": 2040,
+      "kind": "internal",
+      "body": {
+        "module": "P051",
+        "lowC": 17.2,
+        "highC": 17.8,
+        "fixture": "F9",
+        "boot": 7,
+        "at": 17210
+      }
+    },
+    {
+      "device": "tester",
+      "at": 2060,
+      "kind": "pulse",
+      "body": {
+        "module": "P051",
+        "bay": "V1",
+        "token": "study-24",
+        "ms": 1500,
+        "amp": 4,
+        "volts": 11.32,
+        "capacity": 90.2,
+        "at": 18210
+      }
     }
   ]
 }

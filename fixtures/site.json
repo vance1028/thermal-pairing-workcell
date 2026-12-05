@@ -76,5 +76,63 @@
     "internalReportPeriodMs": 1000,
     "minReferenceBatchSize": 2,
     "mountReferenceAt": 15100
+  },
+  "slotOptions": {
+    "availableAt": 11500,
+    "singleColdSeat": true,
+    "f6RemountMs": 1100,
+    "f8RemountMs": 250,
+    "handoverMs": 360
+  },
+  "pairingObservations": [
+    {
+      "module": "P022",
+      "zone": "warm",
+      "capacity": 90.4,
+      "droopV": 0.38,
+      "recoveryMs": 310,
+      "clamp": "F6",
+      "curve": "W5"
+    },
+    {
+      "module": "P034",
+      "zone": "warm",
+      "capacity": 90.2,
+      "droopV": 0.42,
+      "recoveryMs": 316,
+      "clamp": "F8",
+      "curve": "W8"
+    },
+    {
+      "module": "P039",
+      "zone": "warm",
+      "capacity": 89.5,
+      "droopV": 0.37,
+      "recoveryMs": 312,
+      "clamp": "F7",
+      "curve": "W17"
+    },
+    {
+      "module": "P051",
+      "zone": "warm",
+      "capacity": 90.2,
+      "droopV": 0.39,
+      "recoveryMs": 310,
+      "clamp": "F9",
+      "curve": "W18"
+    },
+    {
+      "module": "P034",
+      "zone": "cool",
+      "capacity": 90.2,
+      "droopV": 0.4,
+      "recoveryMs": 309,
+      "clamp": "F8",
+      "curve": "study-18"
+    }
+  ],
+  "heldFor": {
+    "P022": "R2",
+    "P039": "R1"
   }
 }
