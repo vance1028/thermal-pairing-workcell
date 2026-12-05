@@ -1,10 +1,11 @@
-{"kind": "test", "body": {"bay": "S1", "fixture": "F1", "serial": "P022", "profile": "wide", "token": "attempt5"}}
-{"kind": "phase", "body": {"bay": "S1", "token": "attempt5", "phase": "running", "reason": "received"}}
-{"kind": "pulse", "body": {"bay": "S1", "token": "attempt5", "monotonicMs": 1300, "amp": 26, "volts": 11.3, "tempC": 25}}
-{"kind": "pulse", "body": {"bay": "S2", "token": "attempt8", "monotonicMs": 1300, "amp": -12, "volts": 11.5, "tempC": 24}}
-{"kind": "phase", "body": {"bay": "S2", "token": "attempt8", "phase": "idle", "reason": "tray-open"}}
-{"kind": "test", "body": {"bay": "S3", "fixture": "F3", "serial": "P023", "profile": "shallow", "token": "attempt9"}}
-{"kind": "phase", "body": {"bay": "S3", "token": "attempt9", "phase": "running", "reason": "received"}}
-{"kind": "pulse", "body": {"bay": "S3", "token": "attempt9", "monotonicMs": 1300, "amp": 18, "volts": 11.9, "tempC": 24}}
-{"kind": "pulse", "body": {"bay": "S3", "token": "attempt9", "monotonicMs": 2400, "amp": 0, "volts": 12.1, "tempC": 25}}
-{"kind": "phase", "body": {"bay": "S1", "token": "attempt5", "phase": "stopped", "reason": "bus-limit"}}
+{"kind": "tray", "body": {"module": "P022", "position": "cool", "boot": 8, "observedAt": 5000, "present": true}}
+{"kind": "ambient", "body": {"box": "D1", "zone": "cool", "lowC": 16.4, "highC": 17.2, "at": 5070}}
+{"kind": "internal", "body": {"module": "P022", "lowC": 18.4, "highC": 19.2, "fixture": "F1", "boot": 9, "at": 7410}}
+{"kind": "internal", "body": {"module": "P022", "lowC": 17.7, "highC": 18.1, "fixture": "F1", "boot": 9, "at": 9800}}
+{"kind": "internal", "body": {"module": "P023", "lowC": 17.4, "highC": 17.8, "fixture": "F5", "boot": 3, "at": 8700}}
+{"kind": "tray", "body": {"module": "P022", "position": "shelf-1", "boot": 8, "observedAt": 14950, "present": true}}
+{"kind": "internal", "body": {"module": "P022", "lowC": 17.8, "highC": 18.2, "fixture": "F1", "boot": 9, "at": 15000}}
+{"kind": "fixture", "body": {"bay": "V1", "fixture": "F6", "module": "P022", "match": true, "at": 15400}}
+{"kind": "pulse", "body": {"bay": "V1", "module": "P022", "token": "A5", "ms": 1300, "amp": 4, "volts": 11.3, "capacity": 90, "at": 15910}}
+{"kind": "pulse", "body": {"bay": "V1", "module": "P023", "token": "A6", "ms": 1300, "amp": 4, "volts": 11.37, "capacity": 91, "at": 16600}}
+{"kind": "custody", "body": {"kit": "R1-K1", "module": "P034", "place": "pack", "seal": "undone", "at": 16400}}

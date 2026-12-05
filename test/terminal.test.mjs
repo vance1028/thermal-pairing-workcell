@@ -36,5 +36,5 @@ test('终端在本机连接后发送完整 JSON 行并能收到回复', async ()
   }
 });
 
-const configFacts = [["bus.drawA", 42], ["profiles.1.neverPause.0.1", 6800], ["kitClasses.new.maxDroopDiff", 0.08]];
-const signalFacts = [[0, "test"], [9, "phase"]];
+const configFacts = [["rack.rooms", 1], ["zones.cool.holdMs", 5200], ["kitClasses.new.maxDroopDiff", 0.08]];
+const signalFacts = [[0, "tray"], [10, "custody"]];

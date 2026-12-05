@@ -1,6 +1,6 @@
-# 返修电源盒的谱型试验和合格套件分配
+# 返修电源盒的稳态比对与配套发料
 
-本地工作资料供试验台四象限供电调度联调使用。`fixtures/site.json` 保存合成现场参数，`fixtures/events.ndjson` 保存设备来件。字段和终端通讯见 [设备来件](docs/device-contract.md)。
+本地工作资料供温区和试验台终端联调使用。`fixtures/site.json` 保存合成现场参数，`fixtures/events.ndjson` 保存设备来件。字段和终端通讯见 [设备来件](docs/device-contract.md)。
 
 使用 Node.js 22.14.0。项目使用 Node.js 内置库，无第三方依赖。`npm test` 检查现场参数、样例文件和终端连接。`npm run signals` 输出样例来件，便于检查终端发送内容。
 

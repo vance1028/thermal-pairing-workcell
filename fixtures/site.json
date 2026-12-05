@@ -1,65 +1,75 @@
 {
-  "bus": {
-    "drawA": 42,
-    "feedA": 18
-  },
-  "profiles": [
-    {
-      "id": "shallow",
-      "amps": [
-        18,
-        0
+  "zones": {
+    "cool": {
+      "boundsC": [
+        16,
+        19
       ],
-      "neverPause": []
+      "holdMs": 5200
     },
-    {
-      "id": "wide",
-      "amps": [
-        26,
-        -12,
-        22
+    "warm": {
+      "boundsC": [
+        24,
+        26
       ],
-      "neverPause": [
-        [
-          1200,
-          6800
-        ]
+      "holdMs": 4500
+    }
+  },
+  "allowedHoldMs": 950,
+  "rack": {
+    "rooms": 1,
+    "position": "shelf-1"
+  },
+  "fixtures": {
+    "V1": {
+      "supports": [
+        "legacy",
+        "new"
+      ]
+    },
+    "V2": {
+      "supports": [
+        "legacy"
       ]
     }
-  ],
+  },
   "kitClasses": {
     "legacy": {
+      "zones": [
+        "warm"
+      ],
       "maxCapacityDiff": 3
     },
     "new": {
+      "zones": [
+        "cool",
+        "warm"
+      ],
       "maxCapacityDiff": 2,
-      "maxDroopDiff": 0.08
+      "maxDroopDiff": 0.08,
+      "maxRecoveryMsDiff": 20
     }
   },
   "orders": [
     {
       "id": "R1",
       "type": "legacy",
-      "quantity": 1
+      "quantity": 1,
+      "deadlineMs": 16000
     },
     {
       "id": "R2",
       "type": "new",
-      "quantity": 2
+      "quantity": 1,
+      "deadlineMs": 19500
     }
   ],
-  "bays": [
-    {
-      "id": "S1",
-      "regen": true
-    },
-    {
-      "id": "S2",
-      "regen": true
-    },
-    {
-      "id": "S3",
-      "regen": false
-    }
+  "modules": [
+    "P022",
+    "P023",
+    "P034",
+    "P039",
+    "P051",
+    "P062"
   ]
 }
